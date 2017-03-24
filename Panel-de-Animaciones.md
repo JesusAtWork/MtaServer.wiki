@@ -10,4 +10,4 @@ Para agregar una animacion deves abrir el archivo "clien.lua" y agregar la sigue
 
 Las animaciones las puedes encontrar en el juego,presionando **f1>anim**
 ![](http://i.imgur.com/xsliENK.png)
-ahy sale el grupo y si le das doble clic te aparece el nombre
+* ahy sale el grupo y si le das doble clic te aparece el nombre
